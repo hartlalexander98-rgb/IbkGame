@@ -52,12 +52,12 @@ Jeder Ort hat eine feste Ortsaktion. Nordkette, Axamer Lizum, Mausefalle und USI
 | Tech Café | nichts | 3 Antrieb | offen |
 | WG | nichts | 2 Lernpunkte, 1 Lifestyle | offen |
 | USI | 1 Antrieb | 2 Lifestyle | offen |
-| Mausefalle | 2 Antrieb | 2 Lifestyle | offen |
+| Mausefalle | 2 Antrieb | 2 Lifestyle | fertig |
 | Nordkette | 2 Antrieb | 2 Lifestyle | fertig |
 | Axamer Lizum | 3 Antrieb | 4 Lifestyle | offen |
 
 - **Prüfung:** Die Ortsaktionen an UMIT und Campus Technik zählen als Prüfung. Liegt Jens Wurm aus, brauchst du an der UMIT 6 statt 4 Lernpunkte, gibst aber nur 4 ab.
-- **Tour:** Touren sind Karten der Nordkette. Du brauchst genug Antrieb und bekommst dafür Lifestyle, wie auf der Karte angegeben.
+- **Tour und Party:** Touren sind Karten der Nordkette, Partys sind Karten der Mausefalle. Du brauchst genug Antrieb und bekommst dafür Lifestyle, wie auf der Karte angegeben.
 
 ## Zusammenarbeiten
 
@@ -116,7 +116,7 @@ Hat jemand beide Ziele erreicht, spielt ihr die Runde noch fertig. Haben mehrere
 
 Die Werte stammen aus je 4.000 Computerspielen mit 2, 3, 4 und 5 Personen. Zu viert endeten die meisten Partien nach 9 bis 13 Runden. Stolpersteine, Handel, Gruppenprojekte und einige Joker waren nicht dabei.
 
-- [ ] Sind Erasmus-Student, Streberin und Bergfexin zu stark? Sie gewannen am Computer etwas zu oft.
-- [ ] Sind Partylöwe und ÖH-Aktivistin stark genug? Sie gewannen am Computer zu selten. Der Joker der ÖH-Aktivistin war nicht eingerechnet.
+- [ ] Ist der Erasmus-Student zu stark? Er gewann am Computer etwas zu oft.
+- [ ] Sind Pendlerin und ÖH-Aktivistin stark genug? Sie gewannen am Computer zu selten. Ihre Joker waren nicht eingerechnet.
 - [ ] Werden Gruppenprojekte oft genug fertig?
 - [ ] Tun Stolpersteine genug weh, oder braucht jede Person 3 davon?
