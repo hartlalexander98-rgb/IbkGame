@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" font-family="Verdana,Arial,sans-serif">
+<title>IbkGame – Spielbrett Innsbruck (A3)</title>
+<rect width="1680" height="1188" fill="#cfe0b4"/>
+<g id="landschaft">
+<path d="M0 0H1680V230Q1500 260 1300 225T900 300 480 330 0 310z" fill="#a9c391"/>
+<path d="M0 860Q220 800 430 900T800 1040 1250 1000 1680 850V1188H0z" fill="#a9c391"/>
+<path d="M-40 250L110 80L260 250z" fill="#8b9a9c"/><path d="M110 80l45 51-26-10-20 20-20-20-26 10z" fill="#fff"/>
+<path d="M160 260L330 60L500 260z" fill="#7d8d91"/><path d="M330 60l51 60-29-12-22 24-22-24-29 12z" fill="#fff"/>
+<path d="M900 245L1080 55L1260 245z" fill="#7d8d91"/><path d="M1080 55l54 57-31-11-23 23-23-23-31 11z" fill="#fff"/>
+<path d="M1140 215L1290 65L1440 215z" fill="#8b9a9c"/><path d="M1290 65l45 45-26-9-20 18-20-18-26 9z" fill="#fff"/>
+<path d="M1420 205L1580 55L1740 205z" fill="#7d8d91"/><path d="M1580 55l48 45-27-9-21 18-21-18-27 9z" fill="#fff"/>
+<path d="M390 275L570 50L750 275z" fill="#8b9a9c"/><path d="M570 50l54 68-31-14-23 27-23-27-31 14z" fill="#fff"/>
+<path d="M580 290L800 20L1020 290z" fill="#75868b"/><path d="M800 20l66 81-37-16-29 32-29-32-37 16z" fill="#fff"/>
+<path d="M-50 1120L90 930L230 1120z" fill="#7d8d91"/><path d="M90 930l42 57-24-11-18 23-18-23-24 11z" fill="#fff"/>
+<path d="M300 1150L450 980L600 1150z" fill="#8b9a9c"/><path d="M450 980l45 51-26-10-20 20-20-20-26 10z" fill="#fff"/>
+<path d="M1190 1130L1420 910L1650 1130z" fill="#7d8d91"/><path d="M1420 910l69 66-39-13-30 26-30-26-39 13z" fill="#fff"/>
+</g>
+<g id="stadt" fill="#e9dcc3">
+<path d="M330 420Q470 390 590 450T760 500L700 585Q560 600 330 575z"/>
+<path d="M560 740Q700 640 850 565T1200 560L1290 700Q1240 850 1060 880T700 900 560 850z"/>
+<path d="M1310 330Q1420 230 1570 290T1590 430L1330 440z"/>
+</g>
+<g id="strassen" fill="none" stroke="#fff" stroke-width="5" opacity=".8"><path d="M340 545Q560 500 740 540M600 860Q800 700 1000 590M700 890Q900 800 1230 800M860 590L930 870M1000 570L1040 870M1330 400Q1450 420 1580 380"/></g>
+<g id="fluesse" fill="none" stroke="#5fa8d3" stroke-linecap="round"><path d="M-20 650C200 600 350 680 520 660S720 580 830 520 1100 500 1240 515 1500 520 1700 440" stroke-width="34"/><path d="M985 1200C960 1080 1010 960 1190 890S1230 620 1240 515" stroke-width="14"/></g>
+<g id="flughafen"><rect x="225" y="715" width="230" height="20" rx="4" fill="#8d949a" transform="rotate(4 340 725)"/><path d="M245 726L435 739" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/></g>
+<g id="orte" font-size="19" fill="#43513a" text-anchor="middle" font-style="italic"><text x="395" y="770">Flughafen</text><text x="965" y="615">Altstadt</text><text x="850" y="1000">Bergisel</text><text x="1555" y="270">Hall in Tirol</text><text x="1420" y="1155" fill="#fff">Patscherkofel</text><g fill="#1d5f8a"><text x="1370" y="560">Inn</text><text x="1265" y="850">Sill</text></g></g>
+<g id="pfade" fill="none" stroke-linecap="round"><path d="M235 425Q350 465 465 505M465 505Q567 284 800 215M465 505Q592 646 610 835M610 835Q722 755 835 675M835 675Q897 439 800 215M835 675Q985 646 1110 735M1110 735Q1352 599 1440 335M610 835Q408 837 270 985M235 425Q372 698 270 985M610 835Q919 1079 1110 735M1440 335Q1142 157 800 215" stroke="#4a3b2a" stroke-width="14"/><path d="M235 425Q350 465 465 505M465 505Q567 284 800 215M465 505Q592 646 610 835M610 835Q722 755 835 675M835 675Q897 439 800 215M835 675Q985 646 1110 735M1110 735Q1352 599 1440 335M610 835Q408 837 270 985M235 425Q372 698 270 985M610 835Q919 1079 1110 735M1440 335Q1142 157 800 215" stroke="#f6e7c1" stroke-width="8"/></g>
+<g id="felder" fill="#fffaf0" stroke="#4a3b2a" stroke-width="4">
+<g id="cafe-technik"><circle cx="369" cy="472" r="19"/></g>
+<g id="technik-nord"><circle cx="506" cy="430" r="19"/><circle cx="542" cy="381" r="19"/><circle cx="584" cy="337" r="19"/><circle cx="630" cy="298" r="19"/><circle cx="681" cy="265" r="19"/></g>
+<g id="technik-oeh"><circle cx="544" cy="615" r="19"/><circle cx="565" cy="659" r="19"/><circle cx="583" cy="704" r="19"/><circle cx="596" cy="750" r="19"/></g>
+<g id="oeh-bib"><circle cx="707" cy="766" r="19"/></g>
+<g id="bib-nord"><circle cx="852" cy="591" r="19"/><circle cx="858" cy="538" r="19"/><circle cx="859" cy="484" r="19"/><circle cx="856" cy="431" r="19"/><circle cx="849" cy="378" r="19"/><circle cx="838" cy="326" r="19"/></g>
+<g id="bib-wg"><circle cx="921" cy="668" r="19"/><circle cx="979" cy="676" r="19"/><circle cx="1035" cy="693" r="19"/></g>
+<g id="wg-umit"><circle cx="1182" cy="689" r="19"/><circle cx="1234" cy="648" r="19"/><circle cx="1281" cy="604" r="19"/><circle cx="1323" cy="555" r="19"/><circle cx="1361" cy="502" r="19"/><circle cx="1394" cy="445" r="19"/></g>
+<g id="oeh-liz"><circle cx="524" cy="843" r="19"/><circle cx="473" cy="855" r="19"/><circle cx="424" cy="873" r="19"/><circle cx="377" cy="898" r="19"/><circle cx="333" cy="927" r="19"/></g>
+<g id="cafe-liz"><circle cx="281" cy="536" r="19"/><circle cx="297" cy="595" r="19"/><circle cx="308" cy="656" r="19"/><circle cx="313" cy="718" r="19"/><circle cx="313" cy="780" r="19"/><circle cx="306" cy="842" r="19"/><circle cx="294" cy="903" r="19"/></g>
+<g id="oeh-wg"><circle cx="712" cy="901" r="19"/><circle cx="771" cy="925" r="19"/><circle cx="834" cy="936" r="19"/><circle cx="898" cy="930" r="19"/><circle cx="957" cy="907" r="19"/><circle cx="1009" cy="869" r="19"/><circle cx="1052" cy="822" r="19"/></g>
+<g id="umit-nord"><circle cx="1365" cy="294" r="19"/><circle cx="1300" cy="265" r="19"/><circle cx="1234" cy="242" r="19"/><circle cx="1165" cy="223" r="19"/><circle cx="1096" cy="210" r="19"/><circle cx="1026" cy="203" r="19"/><circle cx="956" cy="201" r="19"/><circle cx="885" cy="204" r="19"/></g>
+</g>
+<g id="locations" font-size="23" font-weight="bold" text-anchor="middle">
+<g id="cafe" transform="translate(235 425)"><circle r="56" fill="#a8562a" stroke="#fff" stroke-width="7"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M-24-12h36v20q0 14-18 14t-18-14zM12-6h6q8 0 8 8t-8 8h-6M-14-20v-10M0-20v-10"/></g><rect x="-91.5" y="46" width="183" height="36" rx="18" fill="#fff" stroke="#a8562a" stroke-width="4"/><text y="72" fill="#222">Tech Café</text></g>
+<g id="technik" transform="translate(465 505)"><circle r="56" fill="#2f6db5" stroke="#fff" stroke-width="7"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M-28 24v-34l18 10v-10l18 10v-28h18v52z"/></g><rect x="-134" y="46" width="268" height="36" rx="18" fill="#fff" stroke="#2f6db5" stroke-width="4"/><text y="72" fill="#222">Campus Technik</text></g>
+<g id="nord" transform="translate(800 215)"><circle r="56" fill="#4b6478" stroke="#fff" stroke-width="7"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M-32 22L-8-22 6 2l8-12 18 32zM-16-7l8 6 8-6"/></g><rect x="-91.5" y="46" width="183" height="36" rx="18" fill="#fff" stroke="#4b6478" stroke-width="4"/><text y="72" fill="#222">Nordkette</text></g>
+<g id="bib" transform="translate(835 675)"><circle r="56" fill="#8a3558" stroke="#fff" stroke-width="7"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M0-16q-14-10-30-6v38q16-4 30 6 14-10 30-6v-38q-16-4-30 6v38"/></g><rect x="-74.5" y="46" width="149" height="36" rx="18" fill="#fff" stroke="#8a3558" stroke-width="4"/><text y="72" fill="#222">Uni Bib</text></g>
+<g id="oeh" transform="translate(610 835)"><circle r="56" fill="#c23b32" stroke="#fff" stroke-width="7"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M-28-20h56v32H-4l-14 14v-14h-10zM-16-9h32M-16 1h20"/></g><rect x="-74.5" y="46" width="149" height="36" rx="18" fill="#fff" stroke="#c23b32" stroke-width="4"/><text y="72" fill="#222">ÖH Büro</text></g>
+<g id="wg" transform="translate(1110 735)"><circle r="56" fill="#6b4fa0" stroke="#fff" stroke-width="7"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M-30 0L0-26 30 0M-22-6v30h44v-30M-6 24V6h12v18"/></g><rect x="-32" y="46" width="64" height="36" rx="18" fill="#fff" stroke="#6b4fa0" stroke-width="4"/><text y="72" fill="#222">WG</text></g>
+<g id="umit" transform="translate(1440 335)"><circle r="56" fill="#12807a" stroke="#fff" stroke-width="7"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M-8-26h16v18h18v16H8v18H-8V8h-18V-8h18z"/></g><rect x="-100" y="46" width="200" height="36" rx="18" fill="#fff" stroke="#12807a" stroke-width="4"/><text y="72" fill="#222">UMIT Tirol</text></g>
+<g id="liz" transform="translate(270 985)"><circle r="56" fill="#24709a" stroke="#fff" stroke-width="7"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M-28 10L20-22M-20 24L28-8M-28 10q-6 4-4 8M-20 24q-6 4-4 8M-8-22L14 22"/></g><rect x="-117" y="46" width="234" height="36" rx="18" fill="#fff" stroke="#24709a" stroke-width="4"/><text y="72" fill="#222">Axamer Lizum</text></g>
+</g>
+<g id="titel"><text x="1100" y="1145" text-anchor="middle" font-size="36" font-weight="bold" fill="#26352c">Innsbruck</text></g>
+<g id="kompass" transform="translate(1610 1110)"><circle r="38" fill="#fff" stroke="#4a3b2a" stroke-width="4"/><path d="M0-30L9 4H-9z" fill="#c23b32"/><text y="25" text-anchor="middle" font-size="20" font-weight="bold">N</text></g>
+<rect x="8" y="8" width="1664" height="1172" fill="none" stroke="#4a3b2a" stroke-width="16"/>
+</svg>
