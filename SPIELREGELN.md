@@ -46,18 +46,18 @@ Jeder Ort hat eine feste Ortsaktion. Nordkette, Axamer Lizum, Mausefalle und USI
 | Ort | Du gibst ab | Du erhältst | Kartenstapel |
 | --- | --- | --- | --- |
 | UMIT Tirol | 4 Lernpunkte | 4 ECTS | fertig |
-| Campus Technik | 3 Lernpunkte | 3 ECTS | offen |
-| Uni Bib | nichts | 3 Lernpunkte | offen |
-| ÖH Büro | 1 Antrieb | 2 Lernpunkte, 1 Lifestyle | offen |
-| Tech Café | nichts | 3 Antrieb | offen |
-| WG | nichts | 2 Lernpunkte, 1 Lifestyle | offen |
-| USI | 1 Antrieb | 2 Lifestyle | offen |
+| Campus Technik | 3 Lernpunkte | 3 ECTS | fertig |
+| Uni Bib | nichts | 3 Lernpunkte | fertig |
+| ÖH Büro | 1 Antrieb | 2 Lernpunkte, 1 Lifestyle | fertig |
+| Tech Café | nichts | 3 Antrieb | fertig |
+| WG | nichts | 2 Lernpunkte, 1 Lifestyle | fertig |
+| USI | 1 Antrieb | 2 Lifestyle | fertig |
 | Mausefalle | 2 Antrieb | 2 Lifestyle | fertig |
 | Nordkette | 2 Antrieb | 2 Lifestyle | fertig |
-| Axamer Lizum | 3 Antrieb | 4 Lifestyle | offen |
+| Axamer Lizum | 3 Antrieb | 4 Lifestyle | fertig |
 
 - **Prüfung:** Die Ortsaktionen an UMIT und Campus Technik zählen als Prüfung. Liegt Jens Wurm aus, brauchst du an der UMIT 6 statt 4 Lernpunkte, gibst aber nur 4 ab.
-- **Tour und Party:** Touren sind Karten der Nordkette, Partys sind Karten der Mausefalle. Du brauchst genug Antrieb und bekommst dafür Lifestyle, wie auf der Karte angegeben.
+- **Lifestyle-Karten:** Touren (Nordkette), Pisten (Axamer Lizum), Partys (Mausefalle) und Trainings (USI) funktionieren gleich. Du brauchst genug Antrieb und bekommst dafür Lifestyle, wie auf der Karte angegeben.
 
 ## Zusammenarbeiten
 
@@ -101,8 +101,8 @@ Jeder Charakter hat eine dauerhafte Stärke, einen Joker und eine Schwäche. Nac
 | Der Minimalist | 3 / 0 | Braucht für Prüfungen 1 Lernpunkt weniger | Besteht eine Prüfungskarte, obwohl bis zu 3 Lernpunkte fehlen | Startet ohne Lernpunkte | Campus Technik |
 | Die ÖH-Aktivistin | 3 / 3 | ÖH Büro kostenlos und mit 1 Lifestyle extra, jede Kooperation bringt 1 Lifestyle extra | Hebt eine Karte, einen Joker oder einen Stein auf | Darf keine Stolpersteine legen | ÖH Büro |
 | Der Erasmus-Student | 4 / 0 | Trifft er am Ziel auf andere: 1 Lifestyle und 1 Lernpunkt | Tauscht den Platz mit einer Person | Startet ohne Lernpunkte | WG |
-| Der Dauerstudent | 3 / 2 | Zieht 2 Karten und spielt eine davon | Er und eine Person an seinem Ort erhalten je 2 Lernpunkte | Braucht 3 ECTS mehr zum Sieg | Tech Café |
-| Die Pendlerin | 2 / 2 | Reisen ab 2 Wegen kosten 1 Antrieb weniger | Legt bis zu 2 Stolpersteine kostenlos | WG und Mausefalle bringen 1 Lifestyle weniger | USI |
+| Der Dauerstudent | 3 / 2 | Zieht 2 Karten und spielt eine davon | Er und eine Person an seinem Ort erhalten je 2 Lernpunkte | Braucht 5 ECTS mehr zum Sieg | Tech Café |
+| Die Pendlerin | 2 / 2 | Reisen ab 2 Wegen kosten 1 Antrieb weniger | Legt bis zu 2 Stolpersteine kostenlos | Mausefalle bringt 1 Lifestyle weniger | USI |
 
 Muss jemand mehr abgeben, als vorhanden ist, gibt er alles ab, was er hat.
 
@@ -116,7 +116,7 @@ Hat jemand beide Ziele erreicht, spielt ihr die Runde noch fertig. Haben mehrere
 
 Die Werte stammen aus je 4.000 Computerspielen mit 2, 3, 4 und 5 Personen. Zu viert endeten die meisten Partien nach 9 bis 13 Runden. Stolpersteine, Handel, Gruppenprojekte und einige Joker waren nicht dabei.
 
-- [ ] Ist der Erasmus-Student zu stark? Er gewann am Computer etwas zu oft.
-- [ ] Sind Pendlerin und ÖH-Aktivistin stark genug? Sie gewannen am Computer zu selten. Ihre Joker waren nicht eingerechnet.
+- [ ] Gewinnen alle Charaktere etwa gleich oft? Am Computer lagen sie zu viert nah beieinander.
+- [ ] Lohnt sich die Nordkette genug? Am Computer reiste dort kaum jemand hin, weil Axamer Lizum mehr Lifestyle bringt.
 - [ ] Werden Gruppenprojekte oft genug fertig?
 - [ ] Tun Stolpersteine genug weh, oder braucht jede Person 3 davon?
