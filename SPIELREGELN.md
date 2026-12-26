@@ -2,7 +2,7 @@
 
 Stand: 26. Dezember 2026
 
-Wer zuerst **30 ECTS und 15 Lifestyle** hat, gewinnt das Semester in Innsbruck. Das Spiel ist für 2 bis 5 Personen und dauert zu viert etwa 12 Runden.
+Wer zuerst **30 ECTS und 15 Lifestyle** hat, gewinnt das Semester in Innsbruck. Das Spiel ist für 2 bis 5 Personen und dauert zu viert etwa 11 Runden.
 
 ## Ziel und Punkte
 
@@ -41,7 +41,7 @@ Deinen Joker und einen Stolperstein darfst du jederzeit in deinem Zug einsetzen.
 
 ## Orte
 
-Jeder Ort hat eine feste Ortsaktion. Orte ohne Kartenstapel funktionieren dadurch schon jetzt.
+Jeder Ort hat eine feste Ortsaktion. Nordkette, Axamer Lizum, Mausefalle und USI sind Lifestyle-Orte: Ihre Aktionen und Karten bringen nur Lifestyle. Lernpunkte gibt es in der Uni Bib, in der WG und teilweise an den Unis.
 
 | Ort | Du gibst ab | Du erhältst | Kartenstapel |
 | --- | --- | --- | --- |
@@ -50,14 +50,14 @@ Jeder Ort hat eine feste Ortsaktion. Orte ohne Kartenstapel funktionieren dadurc
 | Uni Bib | nichts | 3 Lernpunkte | offen |
 | ÖH Büro | 1 Antrieb | 2 Lernpunkte, 1 Lifestyle | offen |
 | Tech Café | nichts | 3 Antrieb | offen |
-| WG | nichts | 2 Antrieb, 1 Lifestyle | offen |
-| USI | nichts | 1 Antrieb, 1 Lifestyle | offen |
+| WG | nichts | 2 Lernpunkte, 1 Lifestyle | offen |
+| USI | 1 Antrieb | 2 Lifestyle | offen |
 | Mausefalle | 2 Antrieb | 2 Lifestyle | offen |
 | Nordkette | 2 Antrieb | 2 Lifestyle | fertig |
 | Axamer Lizum | 3 Antrieb | 4 Lifestyle | offen |
 
 - **Prüfung:** Die Ortsaktionen an UMIT und Campus Technik zählen als Prüfung. Liegt Jens Wurm aus, brauchst du an der UMIT 6 statt 4 Lernpunkte, gibst aber nur 4 ab.
-- **Tour:** Jede geschaffte Tour auf der Nordkette bringt auch 1 Lifestyle. Das steht schon auf der Karte.
+- **Tour:** Touren sind Karten der Nordkette. Du brauchst genug Antrieb und bekommst dafür Lifestyle, wie auf der Karte angegeben.
 
 ## Zusammenarbeiten
 
@@ -110,13 +110,13 @@ Muss jemand mehr abgeben, als vorhanden ist, gibt er alles ab, was er hat.
 
 Hat jemand beide Ziele erreicht, spielt ihr die Runde noch fertig. Haben mehrere beide Ziele geschafft, gewinnt, wer zusammen die meisten Punkte über den eigenen Zielen hat. Bei Gleichstand teilt ihr euch den Sieg.
 
-**Kurzes Spiel:** Spielt auf 20 ECTS und 10 Lifestyle. Zu viert sind das etwa 9 Runden.
+**Kurzes Spiel:** Spielt auf 20 ECTS und 10 Lifestyle. Zu viert sind das etwa 8 Runden.
 
 ## Für die Proberunde
 
-Die Werte stammen aus je 4.000 Computerspielen mit 2, 3, 4 und 5 Personen. Zu viert endeten die meisten Partien nach 10 bis 14 Runden. Stolpersteine, Handel, Gruppenprojekte und einige Joker waren nicht dabei.
+Die Werte stammen aus je 4.000 Computerspielen mit 2, 3, 4 und 5 Personen. Zu viert endeten die meisten Partien nach 9 bis 13 Runden. Stolpersteine, Handel, Gruppenprojekte und einige Joker waren nicht dabei.
 
-- [ ] Sind Streberin, Pendlerin und Bergfexin zu stark? Sie gewannen am Computer etwas zu oft.
-- [ ] Ist die ÖH-Aktivistin stark genug? Ihr Joker war nicht eingerechnet.
+- [ ] Sind Erasmus-Student, Streberin und Bergfexin zu stark? Sie gewannen am Computer etwas zu oft.
+- [ ] Sind Partylöwe und ÖH-Aktivistin stark genug? Sie gewannen am Computer zu selten. Der Joker der ÖH-Aktivistin war nicht eingerechnet.
 - [ ] Werden Gruppenprojekte oft genug fertig?
 - [ ] Tun Stolpersteine genug weh, oder braucht jede Person 3 davon?
